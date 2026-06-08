@@ -1,8 +1,7 @@
 <?php
 
-echo "Welcome to the dashboard!";
+echo "Welcome our age calculator <br>";
 echo "<br>";
-
 
 
 ?>
